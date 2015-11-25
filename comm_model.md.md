@@ -25,7 +25,7 @@
     }
     ```
 * to name a player
-  * ```javascript
+   ```javascript
     playerName = {
         gameUID = int / long / string
 	name = string
@@ -34,7 +34,9 @@
     }
     ```
 
+
 ### SERVER TO CLIENT ###
+
 
 * send while PLACESTATE( 1 | 2 ) to the client
   * ```javascript
