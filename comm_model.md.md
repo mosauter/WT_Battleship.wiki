@@ -1,15 +1,18 @@
 # COMMUNICATION MODEL #
 
-```javascript
-// CLIENT TO SERVER
-place = {
-    type = PLACE
+
+### CLIENT TO SERVER ###
+* to place a ship
+  * ```javascript
+    place = {
+        type = PLACE
 	playerAuthentication = string
 	gameUID = int / long / string
 	x = int
 	y = int
 	orientation = boolean
-}
+    }
+    ```
 
 shoot = {
     type = SHOOT
