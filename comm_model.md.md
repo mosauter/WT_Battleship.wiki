@@ -65,7 +65,7 @@ SHOOTSTATE = { 	// VICTIM;	    	SHOT1, SHOT2
 ```
 
 * the answer to each shot (the ( HIT | MISS ) States)
-```javascript
+```json
 HITMISS = { 	// HIT, MISS
   hit = boolean
 }
