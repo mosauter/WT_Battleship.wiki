@@ -3,7 +3,7 @@
 
 ### CLIENT TO SERVER ###
 * to place a ship
-```json
+```javascript
 place = {
   type = PLACE
   playerAuthentication = string
@@ -65,7 +65,7 @@ SHOOTSTATE = { 	// VICTIM;	    	SHOT1, SHOT2
 ```
 
 * the answer to each shot (the ( HIT | MISS ) States)
-```json
+```javascript
 HITMISS = { 	// HIT, MISS
   hit = boolean
 }
