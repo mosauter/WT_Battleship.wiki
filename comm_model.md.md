@@ -3,7 +3,7 @@
 
 ### CLIENT TO SERVER ###
 * to place a ship
-```javascript
+```json
 place = {
   type = PLACE
   playerAuthentication = string
