@@ -47,27 +47,14 @@ PLACESTATE = { 	// PLACE1, PLACE2, PLACEERR, FINALPLACE1, FINALPLACE2
 ```
 
 * send while SHOOTSTATE( 1 | 2 ) to the client
-  * the one who is shooting
 ```javascript
-SHOOTSTATE = { 	// SHOOTER; 		SHOT1, SHOT2
+SHOOTSTATE = { 	//	    	SHOT1, SHOT2
   state = IMasterController.getCurrentState()
-  isHitMap = Opponent.BoardField.field
-}
-```
-
-  * the one who is shot at
-```javascript
-SHOOTSTATE = { 	// VICTIM;	    	SHOT1, SHOT2
-  state = IMasterController.getCurrentState()
-  isHitMap = Self.BoardField.field
+  shootMapOpponent = Opponent.BoardField.field
+  shootMapOwn = Self.BoardField.field
+  hitMapOpponent = Opponent....
+  hitMapOwn = Self....
   map = Self.IMasterController.fillMap();
-}
-```
-
-* the answer to each shot (the ( HIT | MISS ) States)
-```javascript
-HITMISS = { 	// HIT, MISS
-  hit = boolean
 }
 ```
 
@@ -77,8 +64,10 @@ WIN = { 	// WIN1, WIN2
   state = IMasterController.getCurrentState()
   winner = login // of the winner
   opponentShips = Opponent.IMasterController.fillMap()
-  opponentHitMap = Opponent.BoardField.field
+  opponentHitMap = Opponent....
   ownShips = Self.IMasterController.fillMap()
-  ownHitMap = Self.IMasterController.fillMap()
+  ownHitMap = Self....
+  shootMapOpponent = Opponent.BoardField.field
+  shootMapOwn = Self.BoardField.field
 }
 ```
