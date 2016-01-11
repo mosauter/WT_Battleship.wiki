@@ -4,35 +4,12 @@
 ### CLIENT TO SERVER ###
 * to place a ship
 ```javascript
-place = {
-  type = PLACE
-  playerAuthentication = string
-  gameUID = int / long / string
-  x = int
-  y = int
-  orientation = boolean
-}
+message = "x y orientation"
 ```
 
 * to shoot on a ship
 ```javascript
-shoot = {
-  type = SHOOT
-  x = int 
-  y = int
-  playerAuthentication = string
-  gameUID = int / long / string
-}
-```
-
-* to name a player
-```javascript
-playerName = {
-  gameUID = int / long / string
-  name = string
-  // for future
-  // name = login
-}
+message = "x y"
 ```
 
 ### SERVER TO CLIENT ###
