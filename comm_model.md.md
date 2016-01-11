@@ -15,6 +15,14 @@ message = "x y"
 ### SERVER TO CLIENT ###
 
 
+* send when starting a game (so when you create a new socket), to determine if on the client if he is the first (`true`) or the second player (`false`):
+```javascript
+START = {
+  state = START
+  firstPlayer = boolean
+}
+```
+
 * send while PLACESTATE( 1 | 2 ) to the client
 ```javascript
 PLACESTATE = { 	// PLACE1, PLACE2, PLACEERR, FINALPLACE1, FINALPLACE2
